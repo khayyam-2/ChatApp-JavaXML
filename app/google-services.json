@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "731610394265",
+    "project_id": "av-messenger-b5492",
+    "storage_bucket": "av-messenger-b5492.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731610394265:android:eb9dd91414d832ceb79208",
+        "android_client_info": {
+          "package_name": "com.example.avmessenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRmIhESd5lp0FbYATlLjcgju90Yu9zFnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
